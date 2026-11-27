@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Search Index Data (Accurately indexed from GitHub and LinkedIn profile)
   const searchIndex = [
     { title: 'About Swaraj Gupta', subtitle: 'AI Engineer & Distributed Systems Architect | NUS & Ex-Ericsson', url: '#about', keywords: 'swaraj gupta bio about nus ericsson ai systems architect' },
-    { title: 'Resume / Curriculum Vitae', subtitle: 'Download Swaraj Gupta Resume (PDF)', url: 'assets/Swaraj_Gupta_Resume.pdf', keywords: 'resume cv curriculum vitae pdf download credentials swaraj gupta' },
+    { title: 'Resume / Curriculum Vitae', subtitle: 'Download Swaraj Gupta Resume (PDF)', url: 'assets/CV___Swaraj_Gupta_2026_11.pdf', keywords: 'resume cv curriculum vitae pdf download credentials swaraj gupta' },
     { title: 'Core Focus & Interests', subtitle: 'Agentic AI, Cloud-Native Big Data, MLOps & Explainable AI', url: '#about', keywords: 'agentic reasoning llm mlops kubernetes spark xai dsp' },
     { title: 'Experience: Maleo Systems', subtitle: 'Software Engineer Intern — BLOCK71 (2026–Present)', url: '#experience', keywords: 'maleo systems block71 nusx multimodal embeddings aerospace mro edge mobile' },
     { title: 'Experience: NUS (MTech in AI Systems)', subtitle: 'Graduate Student in Artificial Intelligence Systems (2026–Present)', url: '#experience', keywords: 'nus singapore national university master ai artificial intelligence systems' },
@@ -205,6 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { title: 'Project: AValidate (Audio-Visual Verification)', subtitle: 'Multimodal Audio-Visual Alignment & Sound-Source Verification', url: '#projects', keywords: 'avalidate multimodal audio visual temporal consistency sound source verification pytorch' },
     { title: 'Project: On-Device Spoken Name Detection', subtitle: 'Samsung PRISM 1st Place Winner (Siamese CNN w/o ASR)', url: '#projects', keywords: 'samsung prism hackathon winner name calling acoustic embeddings siamese cnn librosa' },
     { title: 'Project: GitHub AR/XR Data Mining', subtitle: 'Empirical Software Engineering & XR Artifacts Mining (Mitacs Globalink)', url: '#projects', keywords: 'mitacs globalink ets montreal ar xr extended reality graphql data mining' },
+    { title: 'Certification: NVIDIA NCP-AAI', subtitle: 'NVIDIA Certified Professional: Agentic AI', url: '#skills', keywords: 'nvidia certified professional ncp aai agentic ai llm autonomous agents reasoning' },
     { title: 'Certification: CKAD (CNCF)', subtitle: 'Certified Kubernetes Application Developer (Valid 2024–2027)', url: '#skills', keywords: 'ckad certified kubernetes application developer cncf linux foundation' },
     { title: 'Certification: SnowPro Core (Snowflake)', subtitle: 'Snowflake Certified Core Professional', url: '#skills', keywords: 'snowpro core snowflake cloud data warehouse cert credentials' },
     { title: 'Skills: AI, ML & MLOps', subtitle: 'Autonomous Agents, LangGraph, PyTorch, MLflow, Audio DSP, SHAP', url: '#skills', keywords: 'skills ai ml pytorch mlops mlflow librosa shap langgraph' },
